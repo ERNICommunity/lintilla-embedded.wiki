@@ -147,50 +147,42 @@ In order to coordinate collaboration and source code versioning  we will use Git
 The Hardware for the Hack Sessions is ready. We have five robot models available at the teams' disposal. The robot chassis kits were assembled and the motor driver electronics has been soldered with the very appreciated cooperation of Samuel Hänger.
 
 ![](attic/HackSessionLinilla/pictures/20131018_151445.jpg)  ![](attic/HackSessionLinilla/pictures/20131018_135930.jpg)
-
  
 ## Hardware Resources
 ### Robot Chassis Kit
-
-    Source: http://hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=26248
+* Source: http://hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=26248
 
 ### Controller
-
-    Arduino Mega 2560: http://arduino.cc/en/Main/ArduinoBoardMega2560
-    Sources:
-        http://hobbyking.com/hobbyking/store/__25085__Arduino_Mega_2560_Microcontroller_Board.html
-        http://shop.boxtec.ch/arduino-mega2560-p-40156.html
-        http://www.adafruit.com/products/191
+* Arduino Mega 2560: http://arduino.cc/en/Main/ArduinoBoardMega2560
+* Sources:
+  * http://hobbyking.com/hobbyking/store/__25085__Arduino_Mega_2560_Microcontroller_Board.html
+  * http://shop.boxtec.ch/arduino-mega2560-p-40156.html
+  * http://www.adafruit.com/products/191
 
 ### Motor Driver IC
-
-    H-Bridge Motor Driver, 1A: TI SN754410
-    Datasheet: cdn.boxtec.ch/pub/sparkfun/SN754410.pdf
-    Source: http://shop.boxtec.ch/bridge-motor-treiber-sn754410-p-40931.html
-    Application Example (with Arduino Code): http://web.ics.purdue.edu/~fwinkler/616/sn754410_Arduino.pdf
+* H-Bridge Motor Driver, 1A: TI SN754410
+* Datasheet: cdn.boxtec.ch/pub/sparkfun/SN754410.pdf
+* Source: http://shop.boxtec.ch/bridge-motor-treiber-sn754410-p-40931.html
+* Application Example (with Arduino Code): http://web.ics.purdue.edu/~fwinkler/616/sn754410_Arduino.pdf
 
 ### Ultrasonic Sensor HC-SR04
-
-    Source, specs and additional files: http://hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=31136
-    NewPing Arduino code: http://code.google.com/p/arduino-new-ping/
-    Fritzing project with this sensor: http://fritzing.org/projects/hc-sr04-project
+* Source, specs and additional files: http://hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=31136
+* NewPing Arduino code: http://code.google.com/p/arduino-new-ping/
+* Fritzing project with this sensor: http://fritzing.org/projects/hc-sr04-project
 
 ### LCD Keypad Shield
-
-    source, specs and additional files:
-        http://www.hobbyking.com/hobbyking/store/__25087__Arduino_LCD_Keypad_Shield.html
-        http://www.robotshop.com/dfrobot-lcd-keypad-shield-arduino-1.html
+* source, specs and additional files:
+  * http://www.hobbyking.com/hobbyking/store/__25087__Arduino_LCD_Keypad_Shield.html
+  * http://www.robotshop.com/dfrobot-lcd-keypad-shield-arduino-1.html
 
 ### Angular Rate and Acceleration Sensors (6-DOF)
-
-    IMU Digital Combo Board - 6 Degrees of Freedom ITG3200/ADXL345
-    source, specs and additional files: https://www.sparkfun.com/products/10121
+* IMU Digital Combo Board - 6 Degrees of Freedom ITG3200/ADXL345
+* source, specs and additional files: https://www.sparkfun.com/products/10121
 
 ### Electronic Design
-
-    Fritzing Project: 3WheelerRobot.fzz
-    Fritzing Bread Board View: 3WheelerRobot.pdf
-    Schematic: 3WheelerRobot_Schaltplan.pdf
+* Fritzing Project: 3WheelerRobot.fzz
+* Fritzing Bread Board View: 3WheelerRobot.pdf
+* Schematic: 3WheelerRobot_Schaltplan.pdf
 
 # Architecture Proposal
 ## Deployment / Network Topology
