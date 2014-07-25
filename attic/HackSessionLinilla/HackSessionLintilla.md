@@ -2,7 +2,7 @@
 
 The introduction presentation (30-Oct-2013, Bern): [Hack Sessions - Introduction - Arduino.pptx](attic/HackSessionLinilla/pictures/HackSessions-Introduction-Arduino.pptx)
 
-There is another presentation available (07-March-2014, Barcelona): ERNI Community.ppt
+There is another presentation available (07-March-2014, Barcelona): [ERNI Community.ppt](attic/HackSessionLinilla/pictures/ERNI Community.ppt)
 
 ## Code Repositories
 
