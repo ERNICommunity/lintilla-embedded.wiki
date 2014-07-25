@@ -180,7 +180,7 @@ The Hardware for the Hack Sessions is ready. We have five robot models available
 * source, specs and additional files: https://www.sparkfun.com/products/10121
 
 ### Electronic Design
-* Fritzing Project: 3WheelerRobot.fzz
+* Fritzing Project: [3WheelerRobot.fzz](attic/HackSessionLinilla/pictures/3WheelerRobot.fzz)
 * Fritzing Bread Board View: [3WheelerRobot.pdf](attic/HackSessionLinilla/pictures/3WheelerRobot.pdf)
 * Schematic: [3WheelerRobot_Schaltplan.pdf](attic/HackSessionLinilla/pictures/3WheelerRobot_Schaltplan.pdf)
 
