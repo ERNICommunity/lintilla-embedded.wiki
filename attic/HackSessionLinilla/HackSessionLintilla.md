@@ -146,6 +146,8 @@ In order to coordinate collaboration and source code versioning  we will use Git
 
 The Hardware for the Hack Sessions is ready. We have five robot models available at the teams' disposal. The robot chassis kits were assembled and the motor driver electronics has been soldered with the very appreciated cooperation of Samuel Hänger.
 
+![](attic/HackSessionLinilla/pictures/20131018_151445.jpg)  ![](attic/HackSessionLinilla/pictures/20131018_135930.jpg)
+
  
 ## Hardware Resources
 ### Robot Chassis Kit
