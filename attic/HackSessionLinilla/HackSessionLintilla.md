@@ -41,14 +41,14 @@ Visit the Website http://www.arduino.cc to learn about:
 * getting started: http://arduino.cc/en/Guide/HomePage
 * Language Reference (Arduino API): http://arduino.cc/en/Reference/HomePage
 
-Visit also the Getting started with Arduino wiki page.
+Visit also the [Getting started with Arduino](https://wiki.erninet.ch/display/SWi/01+Getting+started+with+Arduino) wiki page.
 
 ### Know How
 Here you find some resources about the technologies that might be used:
 
 **JSON**
-* DZone Refcard: rc173-010d-JSON_2.pdf
-* Lintilla JSON Protocol Specification 
+* DZone Refcard: [rc173-010d-JSON_2.pdf](http://refcardz.dzone.com/refcardz/core-json)
+* [Lintilla JSON Protocol Specification](https://wiki.erninet.ch/display/SWi/Lintilla+JSON+Protocol+Specification) 
 
 **HTML5**
 * DZone Refcardz
@@ -58,20 +58,20 @@ Here you find some resources about the technologies that might be used:
   * Mobile:  [rc186-010d-html5-mobile_0.pdf](http://refcardz.dzone.com/refcardz/html5-mobile-development)
 
 **Ruby**
-* DZone Refcard, Essential Ruby: rc030-010d-ruby.pdf
+* DZone Refcard, Essential Ruby: [rc030-010d-ruby.pdf](http://refcardz.dzone.com/refcardz/essential-ruby)
 
 **REST**
-* RESTful Service Layer
-* DZone Refcard: rc129-010d-rest_1.pdf
+* [RESTful Service Layer](https://wiki.erninet.ch/display/SWi/RESTful+Service+Layer)
+* DZone Refcard: [rc129-010d-rest_1.pdf](http://refcardz.dzone.com/refcardz/rest-foundations-restful)
 * Sinatra is a domain specific language (DSL) for creating RESTful applications in Ruby: http://www.sinatrarb.com/
 
 **Git**
 * DZone Refcardz
-  * Getting Started with Git:       rc094-020d-Git_2.pdf
-  * Git Patterns and Anti-Patterns: rc178-010d-git-patterns-antipatterns_1.pdf
+  * Getting Started with Git:       [rc094-020d-Git_2.pdf](http://refcardz.dzone.com/refcardz/getting-started-git)
+  * Git Patterns and Anti-Patterns: [rc178-010d-git-patterns-antipatterns_1.pdf](http://refcardz.dzone.com/refcardz/git-patterns-and-anti-patterns)
 
 ### Hack Sessions Git Repositories
-The git repositories we use actually to collaborate within the project are listed here: Git Repositories.
+The git repositories we use actually to collaborate within the project are listed here: [Git Repositories](https://wiki.erninet.ch/display/SWi/Git+Repositories).
 
 
 # Development Environment
@@ -82,7 +82,7 @@ The embedded software development environment we will use is based on Eclipse Ju
 
 This toolchain is already prepared for you and can be simply copied to your PC. You must have a running Java SE 7 environment (not necessarily a JDK) in order to being able to run the tools. To install this toolchain, do the following steps:
 
-1.     Download the zip file HackSessions.zip from here: Arduino Tools
+1.     Download the zip file HackSessions.zip from here: [Arduino Tools](https://www.wuala.com/dniklaus/Archiv/Arduino%20Tools/?key=Zt4eOZcV2asT)
 2.     Unpack the zip file HackSessions.zip and copy the folder HackSessions\HackSessions into C:\
 3.     Run the program C:\HackSessions\Tools\eclipse\eclipse.exe
 4.     Select or keep already selected workspace C:\HackSessions\workspace
