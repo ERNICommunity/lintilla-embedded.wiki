@@ -189,12 +189,10 @@ The Hardware for the Hack Sessions is ready. We have five robot models available
 ![](attic/HackSessionLinilla/pictures/LintillaNetworkTopology.png)
 
 ## Components
+Working draft!
 ![](attic/HackSessionLinilla/pictures/LintillaComponentspng.png)
 
-Working draft!
-
 Legend:
-
-    blue: available
-    green: created as a preparation for the Hack Sessions
-    others: to be created
+* blue: available
+* green: created as a preparation for the Hack Sessions
+* others: to be created
