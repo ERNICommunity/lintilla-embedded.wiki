@@ -51,10 +51,10 @@ Here you find some resources about the technologies that might be used:
 
 **HTML5**
 * DZone Refcardz
-  * Basics:  rc123-010d-html5_1.pdf
-  * Canvas:  rc151-010d-html5-canvas.pdf
-  * Web:     rc177-010d-HTML5-webworkers_0.pdf
-  * Mobile:  rc186-010d-html5-mobile_0.pdf
+  * Basics:  [rc123-010d-html5_1.pdf](http://refcardz.dzone.com/refcardz/html5-new-standards-web-interactivity)
+  * Canvas:  [rc151-010d-html5-canvas.pdf](http://refcardz.dzone.com/refcardz/html5-canvas-web-standard)
+  * Web:     [rc177-010d-HTML5-webworkers_0.pdf](http://refcardz.dzone.com/refcardz/html5-web-workers)
+  * Mobile:  [rc186-010d-html5-mobile_0.pdf](http://refcardz.dzone.com/refcardz/html5-mobile-development)
 
 **Ruby**
 * DZone Refcard, Essential Ruby: rc030-010d-ruby.pdf
