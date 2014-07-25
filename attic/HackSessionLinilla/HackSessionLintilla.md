@@ -186,8 +186,10 @@ The Hardware for the Hack Sessions is ready. We have five robot models available
 
 # Architecture Proposal
 ## Deployment / Network Topology
+![](attic/HackSessionLinilla/pictures/LintillaNetworkTopology.png)
 
 ## Components
+![](attic/HackSessionLinilla/pictures/LintillaComponentspng.png)
 
 Working draft!
 
