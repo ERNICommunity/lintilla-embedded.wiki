@@ -82,22 +82,19 @@ The embedded software development environment we will use is based on Eclipse Ju
 
 This toolchain is already prepared for you and can be simply copied to your PC. You must have a running Java SE 7 environment (not necessarily a JDK) in order to being able to run the tools. To install this toolchain, do the following steps:
 
-1.     Download the zip file _**HackSessions.zip**_ from here: [Arduino Tools](https://www.wuala.com/dniklaus/Archiv/Arduino%20Tools/?key=Zt4eOZcV2asT)
-2.     Unpack the zip file _**HackSessions.zip**_ and copy the folder `HackSessions\HackSessions` into `C:\`
-3.     Run the program C:\HackSessions\Tools\eclipse\eclipse.exe
-4.     Select or keep already selected workspace C:\HackSessions\workspace
-5.     In the Eclipse Project Explorer select the sole project ArdAvr_RobotTest and press the Verify button ![Verify button](attic/HackSessionLinilla/pictures/VerifyButton.png)
-, this starts the compilation. The notion Finished building target: ArdAvr_RobotTest indicates a successful installation.
+1. Download the zip file _**HackSessions.zip**_ from here: [Arduino Tools](https://www.wuala.com/dniklaus/Archiv/Arduino%20Tools/?key=Zt4eOZcV2asT)
+2. Unpack the zip file _**HackSessions.zip**_ and copy the folder `HackSessions\HackSessions` into `C:\`
+3. Run the program `C:\HackSessions\Tools\eclipse\eclipse.exe`
+4. Select or keep already selected workspace `C:\HackSessions\workspace`
+5. In the Eclipse Project Explorer select the sole project `ArdAvr_RobotTest` and press the Verify button ![](attic/HackSessionLinilla/pictures/VerifyButton.png)
+, this starts the compilation. The notion `Finished building target: ArdAvr_RobotTest` indicates a successful installation.
 
-`Just for your information, the following tools will be used (if the steps above would fail):`
 
-    `Java SE 7 (http://www.oracle.com/technetwork/java/javase/downloads)`
-
-    `Arduino 1.5.2 (http://arduino.cc/en/Main/Software)`
-
-    `Eclipse Juno CDT (eclipse-cpp-juno-SR2-win32.zip,  or for 64bit Win7 installations: eclipse-cpp-juno-SR2-win32-x86_64.zip)`
-
-    `Arduino Eclipse Plugin V2.x (for details how to install, see: http://trippylighting.com/teensy-arduino-ect/arduino-eclipse-plugin/arduino-eclipse-plugin-installation/)`
+_Just for your information, the following tools will be used (if the steps above would fail):_
+* _Java SE 7 (http://www.oracle.com/technetwork/java/javase/downloads)_
+* _Arduino 1.5.2 (http://arduino.cc/en/Main/Software)_
+* _Eclipse Juno CDT (eclipse-cpp-juno-SR2-win32.zip,  or for 64bit Win7 installations: eclipse-cpp-juno-SR2-win32-x86_64.zip)_
+* _Arduino Eclipse Plugin V2.x (for details how to install, see: http://trippylighting.com/teensy-arduino-ect/arduino-eclipse-plugin/arduino-eclipse-plugin-installation/)_
 
 
 ## Visual Studio and Arduino
@@ -109,12 +106,9 @@ A nice tutorial can be found here: http://www.engblaze.com/tutorial-using-atmel-
 Hint: I was not able to set the compiler/linker settings for "All Configurations". There was a strange XML error when i tried to save the project properties. Just select the "Release" option instead of "All Configurations" and you are fine...
 
  
-
-`The following tools will be used:`
-
-    `Atmel Studio 6 (http://www.atmel.com/microsite/atmel_studio6/)`
-
-    `Arduino 1.5.2 (http://arduino.cc/en/Main/Software)`
+_The following tools will be used:_
+* _Atmel Studio 6 (http://www.atmel.com/microsite/atmel_studio6/)_
+* _Arduino 1.5.2 (http://arduino.cc/en/Main/Software)_
 
 
 ## Ruby (Rails) Web Client and RESTful Api
@@ -138,15 +132,15 @@ For ease of use, we will be developing the RESTFul Api's using a Ruby framework 
 
 In order to coordinate collaboration and source code versioning  we will use Git as the revision control system. For this, we have to install a Git client. Let's choose TortoiseGit. Follow these steps to install it:
 
-    Download and run the command line environment installer to be found here: Git-1.8.5.2-preview20131230.exe
-        Keep the pre-selected target path C:\Program Files\Git
-        Keep the pre-selected components
-        Keep the pre-selected PATH environment setting Run Git from the Windows Command Prompt
-        Keep the pre-selected line ending conversion setting Checkout Windows-style, commit Unix-style line endings
-    Download and run the Windows Shell extension TortoiseGit installer from here: TortoiseGit-1.8.7.0-32bit.msi (64bit version: TortoiseGit-1.8.7.0-64bit.msi)
-        Keep the pre-selected SSH Client setting TortoiseGitPLink
-        Keep the pre-selected features settings
-        Keep the install location C:\Program Files\TortoiseGit
+1. Download and run the command line environment installer to be found here: [Git-1.8.5.2-preview20131230.exe](http://code.google.com/p/msysgit/downloads/detail?name=Git-1.8.5.2-preview20131230.exe&can=2&q=)
+   1. Keep the pre-selected target path C:\Program Files\Git
+   2. Keep the pre-selected components
+   3. Keep the pre-selected PATH environment setting Run Git from the Windows Command Prompt
+   4. Keep the pre-selected line ending conversion setting Checkout Windows-style, commit Unix-style line endings
+2. Download and run the Windows Shell extension TortoiseGit installer from here: [TortoiseGit-1.8.7.0-32bit.msi](http://download.tortoisegit.org/tgit/1.8.7.0/TortoiseGit-1.8.7.0-32bit.msi) (64bit version: [TortoiseGit-1.8.7.0-64bit.msi](http://download.tortoisegit.org/tgit/1.8.7.0/TortoiseGit-1.8.7.0-64bit.msi))
+   1. Keep the pre-selected SSH Client setting TortoiseGitPLink
+   2. Keep the pre-selected features settings
+   3. Keep the install location C:\Program Files\TortoiseGit
 
 #  Hardware
 
