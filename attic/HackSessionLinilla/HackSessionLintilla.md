@@ -147,7 +147,7 @@ In order to coordinate collaboration and source code versioning  we will use Git
         Keep the pre-selected features settings
         Keep the install location C:\Program Files\TortoiseGit
 
-#1  Hardware
+#  Hardware
 
 The Hardware for the Hack Sessions is ready. We have five robot models available at the teams' disposal. The robot chassis kits were assembled and the motor driver electronics has been soldered with the very appreciated cooperation of Samuel Hänger.
 
