@@ -40,6 +40,7 @@ Visit the Website http://www.arduino.cc to learn about:
 * what Arduino can do
 * getting started: http://arduino.cc/en/Guide/HomePage
 * Language Reference (Arduino API): http://arduino.cc/en/Reference/HomePage
+
 Visit also the Getting started with Arduino wiki page.
 
 ### Know How
