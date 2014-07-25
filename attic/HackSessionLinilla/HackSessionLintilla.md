@@ -135,12 +135,12 @@ In order to coordinate collaboration and source code versioning  we will use Git
 1. Download and run the command line environment installer to be found here: [Git-1.8.5.2-preview20131230.exe](http://code.google.com/p/msysgit/downloads/detail?name=Git-1.8.5.2-preview20131230.exe&can=2&q=)
    1. Keep the pre-selected target path C:\Program Files\Git
    2. Keep the pre-selected components
-   3. Keep the pre-selected PATH environment setting Run Git from the Windows Command Prompt
-   4. Keep the pre-selected line ending conversion setting Checkout Windows-style, commit Unix-style line endings
+   3. Keep the pre-selected PATH environment setting _Run Git from the Windows Command Prompt_
+   4. Keep the pre-selected line ending conversion setting _Checkout Windows-style, commit Unix-style line endings_
 2. Download and run the Windows Shell extension TortoiseGit installer from here: [TortoiseGit-1.8.7.0-32bit.msi](http://download.tortoisegit.org/tgit/1.8.7.0/TortoiseGit-1.8.7.0-32bit.msi) (64bit version: [TortoiseGit-1.8.7.0-64bit.msi](http://download.tortoisegit.org/tgit/1.8.7.0/TortoiseGit-1.8.7.0-64bit.msi))
-   1. Keep the pre-selected SSH Client setting TortoiseGitPLink
+   1. Keep the pre-selected SSH Client setting _TortoiseGitPLink_
    2. Keep the pre-selected features settings
-   3. Keep the install location C:\Program Files\TortoiseGit
+   3. Keep the install location `C:\Program Files\TortoiseGit`
 
 #  Hardware
 
