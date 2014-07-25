@@ -181,8 +181,8 @@ The Hardware for the Hack Sessions is ready. We have five robot models available
 
 ### Electronic Design
 * Fritzing Project: 3WheelerRobot.fzz
-* Fritzing Bread Board View: 3WheelerRobot.pdf
-* Schematic: 3WheelerRobot_Schaltplan.pdf
+* Fritzing Bread Board View: [3WheelerRobot.pdf](attic/HackSessionLinilla/pictures/3WheelerRobot.pdf)
+* Schematic: [3WheelerRobot_Schaltplan.pdf](attic/HackSessionLinilla/pictures/3WheelerRobot_Schaltplan.pdf)
 
 # Architecture Proposal
 ## Deployment / Network Topology
