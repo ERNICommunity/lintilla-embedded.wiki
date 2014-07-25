@@ -86,9 +86,8 @@ This toolchain is already prepared for you and can be simply copied to your PC. 
 2.     Unpack the zip file HackSessions.zip and copy the folder HackSessions\HackSessions into C:\
 3.     Run the program C:\HackSessions\Tools\eclipse\eclipse.exe
 4.     Select or keep already selected workspace C:\HackSessions\workspace
-5.     In the Eclipse Project Explorer select the sole project ArdAvr_RobotTest and press the Verify button , this starts the compilation. The notion Finished building target: ArdAvr_RobotTest indicates a successful installation.
-
-![Verify button](attic/HackSessionLinilla/pictures/VerifyButton.png)
+5.     In the Eclipse Project Explorer select the sole project ArdAvr_RobotTest and press the Verify button ![Verify button](attic/HackSessionLinilla/pictures/VerifyButton.png)
+, this starts the compilation. The notion Finished building target: ArdAvr_RobotTest indicates a successful installation.
 
 `Just for your information, the following tools will be used (if the steps above would fail):`
 
