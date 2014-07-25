@@ -7,7 +7,7 @@ GitHub project https://github.com/ERNICommunity/arduino-blink.
 
 ***
 
-Here is an older Tutorial:
+Here is an older Tutorial (outdated):
 
 [Hack Session April 2014 - Lintilla.Embedded V0.2.pdf](attic/HackSessionLinilla/pictures/Hack Session April 2014 - Lintilla.Embedded V0.2.pdf)
 
