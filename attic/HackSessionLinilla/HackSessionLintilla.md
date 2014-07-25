@@ -82,8 +82,8 @@ The embedded software development environment we will use is based on Eclipse Ju
 
 This toolchain is already prepared for you and can be simply copied to your PC. You must have a running Java SE 7 environment (not necessarily a JDK) in order to being able to run the tools. To install this toolchain, do the following steps:
 
-1.     Download the zip file HackSessions.zip from here: [Arduino Tools](https://www.wuala.com/dniklaus/Archiv/Arduino%20Tools/?key=Zt4eOZcV2asT)
-2.     Unpack the zip file HackSessions.zip and copy the folder HackSessions\HackSessions into C:\
+1.     Download the zip file _**HackSessions.zip**_ from here: [Arduino Tools](https://www.wuala.com/dniklaus/Archiv/Arduino%20Tools/?key=Zt4eOZcV2asT)
+2.     Unpack the zip file _**HackSessions.zip**_ and copy the folder `HackSessions\HackSessions` into `C:\`
 3.     Run the program C:\HackSessions\Tools\eclipse\eclipse.exe
 4.     Select or keep already selected workspace C:\HackSessions\workspace
 5.     In the Eclipse Project Explorer select the sole project ArdAvr_RobotTest and press the Verify button ![Verify button](attic/HackSessionLinilla/pictures/VerifyButton.png)
