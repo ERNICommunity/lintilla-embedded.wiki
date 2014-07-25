@@ -88,6 +88,8 @@ This toolchain is already prepared for you and can be simply copied to your PC. 
 4.     Select or keep already selected workspace C:\HackSessions\workspace
 5.     In the Eclipse Project Explorer select the sole project ArdAvr_RobotTest and press the Verify button , this starts the compilation. The notion Finished building target: ArdAvr_RobotTest indicates a successful installation.
 
+![Verify button](attic/HackSessionLinilla/pictures/VerifyButton.png)
+
 `Just for your information, the following tools will be used (if the steps above would fail):`
 
     `Java SE 7 (http://www.oracle.com/technetwork/java/javase/downloads)`
