@@ -1,4 +1,6 @@
-Achitectural overview of Lintilla
+# Achitectural overview of Lintilla
+## Components
+
 
 [Battery Component](Battery-Component)
 
