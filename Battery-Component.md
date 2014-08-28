@@ -46,3 +46,67 @@ Page 52 of 59
  * the voltage level reached stop state (below BATT_STOP_THRSHD)
  * the voltage level reached shutdown state (below BATT_SHUT_THRSHD)
  * optional: present the charging cycles and the mileage of the battery
+
+# Architecture
+
+## Overview
+
+The following class diagram shows the current Lintilla.Embedded application (git Tag: 2014-04-30_preHackSession-2014-04-30) together with the new to be designed Battery SW component.
+
+![](https://raw.githubusercontent.com/wiki/ERNICommunity/lintilla-embedded/pictures/lintilla_battery_integration_classdiagram.png)
+
+Mainly the application (Sketch) will call the API functions of the Battery component, either to send events or to get status information.
+
+The Battery component on the other side sends out some notification callbacks through the adapter. The specific adapter method implementations by LintillaBatteryAdapter will then call the IVM or some global functions currently still implemented by the sketch.
+
+The final solution will be achieved as soon as all these functions have been moved to dedicated components later on.
+
+# Component Design
+
+The proposed internal structure is shown by the following class diagram:
+![](https://raw.githubusercontent.com/wiki/ERNICommunity/lintilla-embedded/pictures/battery_component_classdiagram.png)
+
+Implement the classes based on this draft and based on the specifications above.
+
+The following class descriptions list the responsibilities and collaborations of the classes to be implemented.
+
+## Battery
+* is the API class for the component
+* creates an object of the type BatteryImpl
+* allows to attach an application specific adapter object implementing the BatteryAdapter interface
+* defines the event methods
+  * startup
+  * voltage sense factor changed
+* defines the status request methods
+  * get battery voltage
+  * is below threshold xy
+  * is battery ok
+* all the methods are directly 'wired' with the corresponding methods of the BatteryImpl class
+
+## BatteryImpl
+* knows the object of an application specific BatteryAdapter implementation, if attached
+* creates the poll timer, recurring, interval 1s
+* creates the startup timer, non-recurring, 500ms
+* defines BattPollTimerAdapter and BattStartupTimerAdapter classes inline
+* injects an anonymous instance of BattPollTimerAdapter into poll timer
+* injects an anonymous instance of BattStartupTimerAdapter into startup timer
+* knows all threshold values, they will be initialized with default constants
+* stores the voltage sense factor (cached from inventory management data)
+* implements the event and status request methods, same signatures as defined in Battery API class
+* performs battery status evaluation
+  * on every poll timer event
+  * do the signal conversion
+  * according to the thresholds
+* the polling timer is started as soon as the startup timer has expired
+* the startup timer will be started on the startup event
+
+## BatteryAdapter
+
+* is a callback interface, all methods are pure virtual
+* provides battery status notifications, according the thresholds
+  * battery good
+  * battery voltage below xy threshold
+* provides voltage sense factor inventory management read request
+
+The following more detailed class diagram gives you some hints for a possible implementation:
+![](https://raw.githubusercontent.com/wiki/ERNICommunity/lintilla-embedded/pictures/battery_component_detailed_classdiagram.png)
