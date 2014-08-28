@@ -1,4 +1,4 @@
-![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/lintilla_cmdhandler_classdiagram.png)
+![](https://github.com/ERNICommunity/lintilla-embedded/wiki/pictures/lintilla_cmdhandler_classdiagram.png)
 
 # CmdSequence
 * holds the root element of a single linked list, containing an arbitrary amount of Cmd objects
