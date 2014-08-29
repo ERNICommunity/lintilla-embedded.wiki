@@ -13,3 +13,4 @@ Lintilla Adapter Implementations | no | [lib/prod/sockets](https://github.com/ER
 Arduino Utils: Timer | yes | [lib/plat/timer](https://github.com/dniklaus/arduino-utils-timer)
 Arduino Utils: Blanking | yes | [lib/plat/blanking](https://github.com/dniklaus/arduino-utils-blanking)
 Arduino Driver: Ultrasonic Ranging | yes | [lib/comp/ultrasonicranging](https://github.com/dniklaus/arduino-driver-ultrasonicranging)
+Arduino Driver: LCD Keypad | yes | [lib/comp/lcdkeypad](https://github.com/dniklaus/arduino-display-lcdkeypad)
