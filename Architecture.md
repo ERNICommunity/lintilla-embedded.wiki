@@ -11,6 +11,7 @@ Lintilla Traction Component | no | [lib/prod/traction](https://github.com/ERNICo
 Lintilla Adapter Implementations | no | [lib/prod/sockets](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/sockets)
 Arduino Utils: Timer | yes | [lib/plat/timer](https://github.com/dniklaus/arduino-utils-timer)
 Arduino Utils: Blanking | yes | [lib/plat/blanking](https://github.com/dniklaus/arduino-utils-blanking)
+[NewPing Library](http://code.google.com/p/arduino-new-ping/)| no | [lib/plat/NewPing](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/plat/NewPing_v1.5/NewPing)
 [Battery Component](Battery-Component) | no | [lib/comp/battery](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/comp/Battery)
 Arduino Driver: Ultrasonic Ranging | yes | [lib/comp/ultrasonicranging](https://github.com/dniklaus/arduino-driver-ultrasonicranging)
 Arduino Driver: LCD Keypad | yes | [lib/comp/lcdkeypad](https://github.com/dniklaus/arduino-display-lcdkeypad)
