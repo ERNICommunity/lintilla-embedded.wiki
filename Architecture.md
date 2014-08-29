@@ -14,3 +14,4 @@ Arduino Utils: Timer | yes | [lib/plat/timer](https://github.com/dniklaus/arduin
 Arduino Utils: Blanking | yes | [lib/plat/blanking](https://github.com/dniklaus/arduino-utils-blanking)
 Arduino Driver: Ultrasonic Ranging | yes | [lib/comp/ultrasonicranging](https://github.com/dniklaus/arduino-driver-ultrasonicranging)
 Arduino Driver: LCD Keypad | yes | [lib/comp/lcdkeypad](https://github.com/dniklaus/arduino-display-lcdkeypad)
+Inventory Mgmt Component | yes | [lib/comp/ivm](https://github.com/dniklaus/arduino-utils-ivm)
