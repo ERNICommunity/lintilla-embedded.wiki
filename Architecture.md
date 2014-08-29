@@ -3,7 +3,6 @@
 
 Component | Submodule | Code Module Path
 --------- | --------- | ----------------
-[Battery Component](Battery-Component) | no | [lib/comp/battery](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/comp/Battery)
 [CmdHandler Component](The-lintilla_cmdhandler-Component) | no | [lib/prod/lintilla_cmdhandler](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_cmdhandler)
 Lintilla Inventory Mgmt Component | no | [lib/prod/lintilla_ivm](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_ivm)
 Lintilla Man Machine I/F | no | [lib/prod/lintilla_mmi](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_mmi)
@@ -12,6 +11,7 @@ Lintilla Traction Component | no | [lib/prod/traction](https://github.com/ERNICo
 Lintilla Adapter Implementations | no | [lib/prod/sockets](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/sockets)
 Arduino Utils: Timer | yes | [lib/plat/timer](https://github.com/dniklaus/arduino-utils-timer)
 Arduino Utils: Blanking | yes | [lib/plat/blanking](https://github.com/dniklaus/arduino-utils-blanking)
+[Battery Component](Battery-Component) | no | [lib/comp/battery](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/comp/Battery)
 Arduino Driver: Ultrasonic Ranging | yes | [lib/comp/ultrasonicranging](https://github.com/dniklaus/arduino-driver-ultrasonicranging)
 Arduino Driver: LCD Keypad | yes | [lib/comp/lcdkeypad](https://github.com/dniklaus/arduino-display-lcdkeypad)
 Inventory Mgmt Component | yes | [lib/comp/ivm](https://github.com/dniklaus/arduino-utils-ivm)
