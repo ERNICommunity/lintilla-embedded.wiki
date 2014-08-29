@@ -13,6 +13,7 @@ Arduino Utils: Timer | yes | [lib/plat/timer](https://github.com/dniklaus/arduin
 Arduino Utils: Blanking | yes | [lib/plat/blanking](https://github.com/dniklaus/arduino-utils-blanking)
 [NewPing Library](http://code.google.com/p/arduino-new-ping/)| no | [lib/plat/NewPing](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/plat/NewPing_v1.5/NewPing)
 [Battery Component](Battery-Component) | no | [lib/comp/battery](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/comp/Battery)
+DC Motor PWM Driver | yes | [lib/comp/motorpwm](https://github.com/dniklaus/arduino-driver-motorpwm)
 Arduino Driver: Ultrasonic Ranging | yes | [lib/comp/ultrasonicranging](https://github.com/dniklaus/arduino-driver-ultrasonicranging)
 Arduino Driver: LCD Keypad | yes | [lib/comp/lcdkeypad](https://github.com/dniklaus/arduino-display-lcdkeypad)
 Inventory Mgmt Component | yes | [lib/comp/ivm](https://github.com/dniklaus/arduino-utils-ivm)
