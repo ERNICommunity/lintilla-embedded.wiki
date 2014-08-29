@@ -7,4 +7,4 @@ Component | Submodule | Code Module Path
 [CmdHandler Component](The-lintilla_cmdhandler-Component) | no | [lib/prod/lintilla_cmdhandler](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_cmdhandler)
 Lintilla IVM component | no | [lib/prod/lintilla_ivm](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_ivm)
 Lintilla Man Machine I/F | no | [lib/prod/lintilla_ivm](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_ivm)
-
+Lintilla Position Tracking | no | [lib/prod/lintilla_positiontracking](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_positiontracking)
