@@ -10,3 +10,6 @@ Lintilla Man Machine I/F | no | [lib/prod/lintilla_ivm](https://github.com/ERNIC
 Lintilla Position Tracking | no | [lib/prod/lintilla_positiontracking](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_positiontracking)
 Lintilla Traction Component | no | [lib/prod/traction](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/traction)
 Lintilla Adapter Implementations | no | [lib/prod/sockets](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/sockets)
+Arduino Utils: Timer | yes | [lib/plat/timer](https://github.com/dniklaus/arduino-utils-timer)
+Arduino Utils: Blanking | yes | [lib/plat/blanking](https://github.com/dniklaus/arduino-utils-blanking)
+Arduino Driver: Ultrasonic Ranging | yes | [lib/comp/ultrasonicranging](https://github.com/dniklaus/arduino-driver-ultrasonicranging)
