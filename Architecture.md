@@ -8,5 +8,5 @@ Component | Submodule | Code Module Path
 Lintilla Inventory Mgmt Component | no | [lib/prod/lintilla_ivm](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_ivm)
 Lintilla Man Machine I/F | no | [lib/prod/lintilla_ivm](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_ivm)
 Lintilla Position Tracking | no | [lib/prod/lintilla_positiontracking](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/lintilla_positiontracking)
-Traction Component | no | [lib/prod/traction](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/traction)
-Adapter Implementations | no | [lib/prod/sockets](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/sockets)
+Lintilla Traction Component | no | [lib/prod/traction](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/traction)
+Lintilla Adapter Implementations | no | [lib/prod/sockets](https://github.com/ERNICommunity/lintilla-embedded/tree/master/lib/prod/sockets)
