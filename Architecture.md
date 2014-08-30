@@ -17,3 +17,4 @@ DC Motor PWM Driver | yes | [lib/comp/motorpwm](https://github.com/dniklaus/ardu
 Arduino Driver: Ultrasonic Ranging | yes | [lib/comp/ultrasonicranging](https://github.com/dniklaus/arduino-driver-ultrasonicranging)
 Arduino Driver: LCD Keypad | yes | [lib/comp/lcdkeypad](https://github.com/dniklaus/arduino-display-lcdkeypad)
 Inventory Mgmt Component | yes | [lib/comp/ivm](https://github.com/dniklaus/arduino-utils-ivm)
+[Arduino Driver: Adafruit CC3000 WiFi](https://learn.adafruit.com/adafruit-cc3000-wifi/cc3000-library-software) | yes | [lib/comp/Adafruit_CC3000](https://github.com/adafruit/Adafruit_CC3000_Library)
