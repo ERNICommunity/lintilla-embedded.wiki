@@ -18,3 +18,4 @@ Arduino Driver: Ultrasonic Ranging | yes | [lib/comp/ultrasonicranging](https://
 Arduino Driver: LCD Keypad | yes | [lib/comp/lcdkeypad](https://github.com/dniklaus/arduino-display-lcdkeypad)
 Inventory Mgmt Component | yes | [lib/comp/ivm](https://github.com/dniklaus/arduino-utils-ivm)
 [Arduino Driver: Adafruit CC3000 WiFi](https://learn.adafruit.com/adafruit-cc3000-wifi/cc3000-library-software) | yes | [lib/comp/Adafruit_CC3000](https://github.com/adafruit/Adafruit_CC3000_Library)
+[Arduino PID Component](http://brettbeauregard.com/blog/2011/04/improving-the-beginners-pid-introduction/) | yes | [lib/comp/PID](https://github.com/ERNICommunity/Arduino-PID-Library)
