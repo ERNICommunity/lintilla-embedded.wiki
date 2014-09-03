@@ -1,5 +1,9 @@
 # Achitectural overview of Lintilla
 ## Components
+### Overview
+![lintilla-components-overview](pictures/lintilla-components-overview.png)
+
+### Details
 
 Component | Submodule | Code Module Path
 --------- | --------- | ----------------
