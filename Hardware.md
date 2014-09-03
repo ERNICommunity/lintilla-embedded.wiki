@@ -1,0 +1,1 @@
+[Lintilla Arduino Controller Pin assignments](https://wiki.erninet.ch/display/SWi/Lintilla+HW%3A+Arduino+Pin+Signal+Assignments)
