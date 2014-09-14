@@ -5,4 +5,5 @@ Welcome to the lintilla-embedded wiki!
 * [Build and Integration](https://github.com/ERNICommunity/lintilla-embedded)
 * [Architecture](Architecture)
 * [Hardware](Hardware)
+* [REST API](REST API)
 * [Hack Session Lintilla](https://github.com/ERNICommunity/lintilla-embedded/wiki/Hack-Session-Lintilla-%28outdated%29): (outdated) information about the work we did in the past
