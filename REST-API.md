@@ -6,6 +6,6 @@ Switch the LCD Backlight on and off.
   * state:
     * 0: light off
     * 1: light on
-* URL example:
+* URL examples:
   * http://robot.IP.Address/light?params=0
   * http://robot.IP.Address/light?params=1
