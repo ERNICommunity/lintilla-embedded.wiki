@@ -16,7 +16,7 @@
 |    13     |    CC3000 WCS                     |                                   |
 |           |                                   |                                   |
 |    18     |    L_SPEED_SENS_IRQ (IRQ   5)     |    obsolete                       |
-|    19     |    Ultrasonic Echo [R_SPEED_SENS_IRQ] (IRQ   4)     |    [obsolete]                       |
+|    19     |    Ultrasonic Echo (R_SPEED_SENS_IRQ) (IRQ   4)     |    (obsolete)                       |
 |    20     |    I2C SDA                        |    6 DOF IMU Sensor   breakout    |
 |    21     |    I2C SCL                        |    6 DOF IMU Sensor   breakout    |
 |           |                                   |                                   |
