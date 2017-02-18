@@ -1,5 +1,5 @@
 * [Lintilla Arduino Controller Pin assignments](Lintilla Arduino Controller Pin assignments)
 * [WiFi Shield](https://wiki.erninet.ch/display/SWi/Lintilla+HW:+WiFi+Shield)
 * [6DOF IMU](https://wiki.erninet.ch/display/SWi/Angular+Rate+Sensors)
-* [LiPo Battery and Battery Voltage Surveillance](https://wiki.erninet.ch/display/SWi/LiPo+Battery+and+Battery+Voltage+Surveillance)
+* [LiPo Battery and Battery Voltage Surveillance](https://github.com/ERNICommunity/lintilla-embedded/wiki/Battery-Component)
 * [Robot Inventory Information](https://wiki.erninet.ch/display/SWi/Hack+Sessions+Robot+Inventory+Information)
